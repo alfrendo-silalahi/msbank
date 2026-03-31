@@ -6,6 +6,8 @@
     "jsr:@std/assert@1": "1.0.19",
     "jsr:@std/bytes@^1.0.5": "1.0.6",
     "jsr:@std/crypto@^1.0.4": "1.0.5",
+    "jsr:@std/crypto@^1.0.5": "1.0.5",
+    "jsr:@std/encoding@^1.0.10": "1.0.10",
     "jsr:@std/encoding@^1.0.9": "1.0.10",
     "jsr:@std/fmt@^1.0.6": "1.0.8",
     "jsr:@std/internal@^1.0.12": "1.0.12",
@@ -16,8 +18,8 @@
       "integrity": "afdbe608bd066cda2ee5dba37c416d332098b9238c51aec223331108e281954c",
       "dependencies": [
         "jsr:@std/bytes",
-        "jsr:@std/crypto",
-        "jsr:@std/encoding",
+        "jsr:@std/crypto@^1.0.4",
+        "jsr:@std/encoding@^1.0.9",
         "jsr:@std/fmt",
         "jsr:@std/path"
       ]
@@ -57,7 +59,9 @@
     "dependencies": [
       "jsr:@db/postgres@~0.19.5",
       "jsr:@hono/hono@^4.12.9",
-      "jsr:@std/assert@1"
+      "jsr:@std/assert@1",
+      "jsr:@std/crypto@^1.0.5",
+      "jsr:@std/encoding@^1.0.10"
     ]
   }
 }
